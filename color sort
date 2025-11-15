@@ -1,0 +1,8 @@
+# A list of colors
+colors = ["red", "blue", "green", "yellow", "purple", "orange"]
+
+# Sort the list alphabetically
+sorted_colors = sorted(colors)
+
+# Print the sorted result
+print("Sorted colors:", sorted_colors)
